@@ -1,0 +1,81 @@
+2026-06-12T22:33:06.411301Z  INFO tailwindcss_oxide::scanner: Provided sources:
+2026-06-12T22:33:06.413690Z  INFO tailwindcss_oxide::scanner: Source: PublicSourceEntry { base: "C:\\Users\\imzam\\Documents\\production website or not", pattern: "**/*", negated: false }
+2026-06-12T22:33:06.440653Z  INFO tailwindcss_oxide::scanner: Optimized sources:
+2026-06-12T22:33:06.440746Z  INFO tailwindcss_oxide::scanner: Source: Auto { base: "C:\\Users\\imzam\\Documents\\production website or not" }
+2026-06-12T22:33:06.450245Z  INFO discover_sources: tailwindcss_oxide::scanner: enter
+2026-06-12T22:33:06.450371Z  INFO discover_sources:walk_synchronous: tailwindcss_oxide::scanner: enter
+2026-06-12T22:33:06.484227Z  INFO discover_sources:walk_synchronous: tailwindcss_oxide::scanner: exit
+2026-06-12T22:33:06.487295Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\lib\\utils.ts"
+2026-06-12T22:33:06.487561Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\components\\about\\TeamGrid.tsx"
+2026-06-12T22:33:06.487716Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\netlify.toml"
+2026-06-12T22:33:06.487977Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\.nvmrc"
+2026-06-12T22:33:06.488061Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\next.config.ts"
+2026-06-12T22:33:06.488329Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\package.json"
+2026-06-12T22:33:06.488388Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\components\\home\\FloatingCards.tsx"
+2026-06-12T22:33:06.488437Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\AGENTS.md"
+2026-06-12T22:33:06.488607Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\postcss.config.mjs"
+2026-06-12T22:33:06.488767Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\app\\about\\page.tsx"
+2026-06-12T22:33:06.488931Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\public\\file.svg"
+2026-06-12T22:33:06.489247Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\components\\home\\HeroSection.tsx"
+2026-06-12T22:33:06.489266Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\components\\order\\OrderPageContent.tsx"
+2026-06-12T22:33:06.489780Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\app\\layout.tsx"
+2026-06-12T22:33:06.490001Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\components\\home\\OfferingIcon.tsx"
+2026-06-12T22:33:06.490205Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\app\\order\\page.tsx"
+2026-06-12T22:33:06.490267Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\components\\order\\OrderTabs.tsx"
+2026-06-12T22:33:06.490315Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\public\\globe.svg"
+2026-06-12T22:33:06.490587Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\components\\home\\OfferingsGrid.tsx"
+2026-06-12T22:33:06.491008Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\app\\page.tsx"
+2026-06-12T22:33:06.491012Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\components\\order\\QuoteDisplay.tsx"
+2026-06-12T22:33:06.491304Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\components\\layout\\Footer.tsx"
+2026-06-12T22:33:06.491350Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\public\\next.svg"
+2026-06-12T22:33:06.491599Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\app\\services\\page.tsx"
+2026-06-12T22:33:06.491704Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\components\\search\\SearchBar.tsx"
+2026-06-12T22:33:06.491794Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\public\\vercel.svg"
+2026-06-12T22:33:06.492024Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\components\\layout\\MobileDrawer.tsx"
+2026-06-12T22:33:06.492133Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\public\\window.svg"
+2026-06-12T22:33:06.492335Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\app\\terms\\page.tsx"
+2026-06-12T22:33:06.492671Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\components\\services\\PricingTierCard.tsx"
+2026-06-12T22:33:06.492719Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\CLAUDE.md"
+2026-06-12T22:33:06.492918Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\components\\layout\\Navbar.tsx"
+2026-06-12T22:33:06.493146Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\README.md"
+2026-06-12T22:33:06.493647Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\components\\layout\\ThemeToggle.tsx"
+2026-06-12T22:33:06.493867Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\components\\about\\AboutHero.tsx"
+2026-06-12T22:33:06.494285Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\tsconfig.json"
+2026-06-12T22:33:06.494686Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\components\\about\\AboutValues.tsx"
+2026-06-12T22:33:06.494710Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\components\\order\\AIAgentChat.tsx"
+2026-06-12T22:33:06.495278Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\types\\index.ts"
+2026-06-12T22:33:06.495283Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\components\\about\\CompanyTimeline.tsx"
+2026-06-12T22:33:06.495663Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\components\\order\\AppointmentBooking.tsx"
+2026-06-12T22:33:06.497172Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\components\\services\\ServicesHero.tsx"
+2026-06-12T22:33:06.497303Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\lib\\constants.ts"
+2026-06-12T22:33:06.498182Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\eslint.config.mjs"
+2026-06-12T22:33:06.499494Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\components\\order\\EmailOrderForm.tsx"
+2026-06-12T22:33:06.501159Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\lib\\about.ts"
+2026-06-12T22:33:06.501584Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\lib\\search.ts"
+2026-06-12T22:33:06.501720Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\components\\order\\OrderHero.tsx"
+2026-06-12T22:33:06.501572Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\lib\\order.ts"
+2026-06-12T22:33:06.503024Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\lib\\services.ts"
+2026-06-12T22:33:06.507033Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\components\\services\\ServiceDetailCard.tsx"
+2026-06-12T22:33:06.510090Z  INFO discover_sources: tailwindcss_oxide::scanner: exit
+2026-06-12T22:33:06.510171Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2026-06-12T22:33:06.510202Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2026-06-12T22:33:06.510245Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2026-06-12T22:33:06.519197Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2026-06-12T22:33:06.519292Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2026-06-12T22:33:06.519345Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2026-06-12T22:33:06.519375Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2026-06-12T22:33:06.520348Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\imzam\\Documents\\production website or not\\app\\globals.css"
+2026-06-12T22:33:06.520410Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2026-06-12T22:33:06.520441Z  INFO extract_candidates:extract_css_variables: tailwindcss_oxide::scanner: enter
+2026-06-12T22:33:06.520467Z  INFO extract_candidates:extract_css_variables:extract: tailwindcss_oxide::scanner: enter
+2026-06-12T22:33:06.521863Z  INFO extract_candidates:extract_css_variables:extract: tailwindcss_oxide::scanner: exit
+2026-06-12T22:33:06.521951Z  INFO extract_candidates:extract_css_variables: tailwindcss_oxide::scanner: exit
+2026-06-12T22:33:06.522943Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2026-06-12T22:33:06.524979Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2026-06-12T22:33:06.525025Z  INFO get_files:discover_sources: tailwindcss_oxide::scanner: enter
+2026-06-12T22:33:06.525041Z  INFO get_files:discover_sources: tailwindcss_oxide::scanner: exit
+2026-06-12T22:33:06.525213Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2026-06-12T22:33:06.527081Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2026-06-12T22:33:06.527123Z  INFO get_globs:discover_sources: tailwindcss_oxide::scanner: enter
+2026-06-12T22:33:06.527145Z  INFO get_globs:discover_sources: tailwindcss_oxide::scanner: exit
+2026-06-12T22:33:06.584693Z  INFO get_globs: tailwindcss_oxide::scanner: exit
